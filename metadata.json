@@ -1,0 +1,6 @@
+{
+  "name": "Aarav Sharma Portfolio",
+  "description": "High-fidelity interactive digital portfolio of Aarav Sharma, an 8th-grade student, coder, and aspiring aerospace engineer. Features achievements, academic highlights, responsive projects (including live interactive simulators), skills, and blogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
